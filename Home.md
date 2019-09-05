@@ -5,8 +5,8 @@ rm geos_c.h NEWS
 
 # extract new files, move them
 tar xfj .downloads/geos-3.6.1.tar.bz2
-mv geos-3.6.1/capi/geos_c.h .
 mv geos-3.6.1/NEWS .
+mv geos-3.6.1/capi/geos_c.h .
 rm -rf geos-3.6.1
 
 # git things
